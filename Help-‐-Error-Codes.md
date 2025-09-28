@@ -26,7 +26,7 @@ MyMedia ask to access file from specific folders when accessing them for the fir
 
 Also see [Tagging](https://github.com/photangralenphie/MyMedia/wiki/Tagging)
 
-## #6: No metadata found in file: <File Name> Please add metadata before importing.
+## #7: No metadata found in file: <File Name> Please add metadata before importing.
 **Root of problem**: MyMedia works offline and needs metadata to display. The metadata needs to be embedded in the original file. 
 
 **How to solve**: Embed some metadata. I reccomend using [Subler](https://github.com/SublerApp/Subler). 
