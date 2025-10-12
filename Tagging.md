@@ -36,7 +36,7 @@ When importing an the first episode, a TV Show will be created be reading the fo
 * Show description
 * Artwork (see Artwork)
 
-## Episode:
+## Episode
 * Artwork (see Artwork)
 * Season Number
 * Episode Number
