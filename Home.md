@@ -3,7 +3,7 @@
 ## Support Pages
 
 * [Tagging](../Tagging)
-* [Help - Error Codes](../Help-%E2%80%90-Error-Codes)
+* [Help - Error Codes](https://github.com/photangralenphie/MyMedia/wiki/Help-%E2%80%90-Error-Codes)
 
 ## Developer Mode
 
